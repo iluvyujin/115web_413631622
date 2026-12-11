@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的書單</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; }
+    h1 { font-size: 28px; }
+    form { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    input { padding: 8px; font-size: 16px; flex: 1; min-width: 120px; }
+    button { padding: 8px 16px; font-size: 16px; cursor: pointer; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; }
+    #error { color: red; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>我的書單</h1>
+
+  <form id="add-form">
+    <input id="title" type="text" placeholder="書名" maxlength="60">
+    <input id="author" type="text" placeholder="作者">
+    <button type="submit">新增</button>
+  </form>
+
+  <p id="error"></p>
+
+  <ul id="book-list"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
